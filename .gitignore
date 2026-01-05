@@ -1,0 +1,19 @@
+# Android / IDE
+*.iml
+.gradle
+/local.properties
+/.idea/
+/build
+/captures
+.externalNativeBuild
+.cxx
+.DS_Store
+
+# Backend secrets
+backend/ServiceAccount.json
+backend/.env
+
+# Python junk
+backend/__pycache__/
+*.pyc
+

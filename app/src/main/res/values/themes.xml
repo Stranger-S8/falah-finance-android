@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Material Components DayNight theme -->
+    <style name="Theme.FalahFinance" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Brand colors -->
+        <item name="colorPrimary">@color/ff_gold</item>
+        <item name="colorPrimaryVariant">@color/ff_gold_dark</item>
+        <item name="colorSecondary">@color/ff_gold</item>
+
+        <!-- Backgrounds -->
+        <item name="android:windowBackground">@color/ff_black</item>
+        <item name="android:colorBackground">@color/ff_black</item>
+
+        <!-- Default text colors -->
+        <item name="android:textColorPrimary">@color/ff_text_primary</item>
+        <item name="android:textColorSecondary">@color/ff_text_secondary</item>
+
+        <!-- Material components defaults -->
+        <item name="colorError">@color/ff_error</item>
+
+        <!-- System bars (keeps bars consistent with your theme) -->
+        <item name="android:statusBarColor">@color/ff_black</item>
+        <item name="android:navigationBarColor">@color/ff_black</item>
+
+        <!-- If you ever disable edge-to-edge, this can help icons visibility in light theme.
+             For pure dark screens it's fine; night version can override if needed. -->
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+    </style>
+
+</resources>

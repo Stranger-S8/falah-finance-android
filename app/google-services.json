@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "118529564742",
+    "project_id": "falah-finance",
+    "storage_bucket": "falah-finance.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:118529564742:android:90a2995e5726ccda7cea47",
+        "android_client_info": {
+          "package_name": "com.falahfinance.falahfinance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7knEVjWEa3Xo1IVaNeB-WZA7qz7m3JjE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

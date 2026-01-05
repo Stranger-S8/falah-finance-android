@@ -1,0 +1,12 @@
+<resources>
+    <color name="ff_black">#FFFFFF</color>
+    <color name="ff_text_primary">#111111</color>
+    <color name="ff_text_secondary">#66000000</color>
+
+    <color name="ff_gold">#D4AF37</color>
+    <color name="ff_gold_dark">#B08A1C</color>
+    <color name="ff_error">#D32F2F</color>
+
+    <color name="ff_card_bg">#F5F5F5</color>
+    <color name="ff_button_bg">#E8E8E8</color>
+</resources>

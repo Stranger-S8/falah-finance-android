@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Global spacing (use in all screens for consistent UI) -->
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="screen_top_padding">32dp</dimen>
+
+    <!-- Card/layout spacing -->
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="card_stroke_width">1dp</dimen>
+    <dimen name="section_spacing">14dp</dimen>
+
+    <!-- Inputs/buttons -->
+    <dimen name="input_spacing">10dp</dimen>
+    <dimen name="button_height">56dp</dimen>
+
+</resources>
