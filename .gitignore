@@ -12,6 +12,7 @@
 # Backend secrets
 backend/ServiceAccount.json
 backend/.env
+app/google-services.json
 
 # Python junk
 backend/__pycache__/
